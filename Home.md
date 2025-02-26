@@ -49,5 +49,5 @@ The CI/CD process is:
 The pipeline workflow file can be found at [swansong-fe-admin-nextjs](https://github.com/HammerheadShark666/swansong-fe-admin-nextjs/blob/main/.github/workflows/main_swansong-fe-admin-nextjs.yml)
 
 ### Completed Pipeline Workflow
-
-<img src="https://user-images.githubusercontent.com/103519731/186966525-22e3f771-7577-4f4c-adca-f5931d4a0d6c.PNG" width="700"/>
+ 
+<img src="https://github.com/user-attachments/assets/008a85f9-ce38-4032-9c8c-9c24a26380ab" width="700"/>
