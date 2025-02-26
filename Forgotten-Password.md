@@ -11,7 +11,7 @@ After submitting their email address, the user will receive an email with a link
  
 The user can change their password in the link page.
 
-<img src="https://user-images.githubusercontent.com/103519731/186890474-46e3b291-4a09-4efa-be44-1f93aadce3f0.PNG" width="500"/>
+<img src="https://github.com/user-attachments/assets/56d7721d-23b7-4177-a6cd-5ba172e542c8" width="400"/>v
 
 ### Code
 
