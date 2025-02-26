@@ -7,6 +7,10 @@ Users can request to change their password.
 
 After submitting their email address, the user will receive an email with a link to the password change page.
  
+
+
+
+
 <img src="https://user-images.githubusercontent.com/103519731/186890474-46e3b291-4a09-4efa-be44-1f93aadce3f0.PNG" width="500"/>
 
 ### Code
