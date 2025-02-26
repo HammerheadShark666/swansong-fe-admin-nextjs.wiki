@@ -44,8 +44,8 @@ The CI/CD process is:
 
 4. The merge to main triggers the ci/cd pipeline workflow to build and deploy the project to the Azure App Service **prod-app-swansong-admin-nextjs**. 
 
-### Code
-[swansong-fe-admin-nextjs](https://github.com/HammerheadShark666/swansong-fe-admin-nextjs)
+### Code 
+
 The pipeline workflow file can be found at [swansong-fe-admin-nextjs](https://github.com/HammerheadShark666/swansong-fe-admin-nextjs/blob/main/.github/workflows/main_swansong-fe-admin-nextjs.yml)
 
 ### Completed Pipeline Workflow
