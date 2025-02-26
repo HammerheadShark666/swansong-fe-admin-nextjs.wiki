@@ -7,6 +7,6 @@ A user can register via the register page, they will then receive a confirmation
 
 ### Code
 
-The code for register can be found at [Register](https://github.com/HammerheadShark666/swansong-fe-admin-nextjs/tree/main/app/(auth)/register).
+The code for register can be found at [Github Code](https://github.com/HammerheadShark666/swansong-fe-admin-nextjs/tree/main/app/(auth)/register).
 
 
