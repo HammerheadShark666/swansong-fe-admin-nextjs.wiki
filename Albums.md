@@ -40,8 +40,7 @@ The album descriptions tab contains a rich text editor component for entering th
 
 <img src="https://github.com/user-attachments/assets/2b80beee-bdfa-4678-9b97-d1e235b70b61" width="800"/>
 
- 
-  
+### Code  
 
 The code for albums can be found at [Github Code](https://github.com/HammerheadShark666/swansong-fe-admin-nextjs/tree/main/app/(secure)/albums)
 
