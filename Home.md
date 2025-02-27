@@ -21,6 +21,7 @@ The project is made up of the following areas:
 - [Artists](./Artists)
 - [Members](./Members)
 - [Look Ups](./Look-Ups) 
+- [Search](./Search) 
 
 ### Api
 
