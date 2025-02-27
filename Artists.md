@@ -47,6 +47,7 @@ The albums tab shows the albums that the artist has released.
 
 <img src="https://github.com/user-attachments/assets/623e2bfe-b752-4470-84bf-b3e1ce96ac3c" width="800"/> 
  
+### Code
 
 The code for artists can be found at [Github Code](https://github.com/HammerheadShark666/swansong-fe-admin-nextjs/tree/main/app/(secure)/artists)
 
