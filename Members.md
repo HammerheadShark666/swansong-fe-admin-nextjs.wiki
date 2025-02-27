@@ -40,5 +40,7 @@ The artists tab shows the artists that the member has been apart of.
   
 <img src="https://github.com/user-attachments/assets/f320596d-30ac-4a74-ab52-e82d06b1d08d" width="800"/> 
 
+### Code
+
 The code for members can be found at [Github Code](https://github.com/HammerheadShark666/swansong-fe-admin-nextjs/tree/main/app/(secure)/members)
 
